@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
-  "category": "automation",
-  "topic": "GitHub Actions로 블로그 배포 자동화",
-  "slug": "github-actions",
-  "command": "python3 scripts/generate_article.py --category automation --topic \"GitHub Actions로 블로그 배포 자동화\" --slug github-actions --scaffold",
-  "generated_at": "2026-11-30T07:01:39.991761+09:00"
+  "date": "2026-12-01",
+  "category": "ai",
+  "topic": "RAG 파이프라인 구축 입문",
+  "slug": "rag",
+  "command": "python3 scripts/generate_article.py --category ai --topic \"RAG 파이프라인 구축 입문\" --slug rag --scaffold",
+  "generated_at": "2026-12-01T14:33:01.716337+09:00"
 }
