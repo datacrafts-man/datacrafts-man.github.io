@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02",
-  "category": "data-analysis",
-  "topic": "결측치 처리 전략 비교",
-  "slug": "topic-2026-12-02",
-  "command": "python3 scripts/generate_article.py --category data-analysis --topic \"결측치 처리 전략 비교\" --slug topic-2026-12-02 --scaffold",
-  "generated_at": "2026-12-02T21:53:48.218612+09:00"
+  "date": "2026-12-04",
+  "category": "projects",
+  "topic": "개인 대시보드 프로젝트 회고",
+  "slug": "topic-2026-12-03",
+  "command": "python3 scripts/generate_article.py --category projects --topic \"개인 대시보드 프로젝트 회고\" --slug topic-2026-12-03 --scaffold",
+  "generated_at": "2026-12-04T02:02:09.566622+09:00"
 }
