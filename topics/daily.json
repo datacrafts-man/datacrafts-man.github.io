@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
-  "category": "career",
-  "topic": "매일 30분 학습 루틴 만들기",
-  "slug": "30",
-  "command": "python3 scripts/generate_article.py --category career --topic \"매일 30분 학습 루틴 만들기\" --slug 30 --scaffold",
-  "generated_at": "2026-12-05T07:20:39.299917+09:00"
+  "date": "2026-12-06",
+  "category": "python",
+  "topic": "Python asyncio 기초와 실무 활용",
+  "slug": "python-asyncio",
+  "command": "python3 scripts/generate_article.py --category python --topic \"Python asyncio 기초와 실무 활용\" --slug python-asyncio --scaffold",
+  "generated_at": "2026-12-06T07:10:12.015278+09:00"
 }
