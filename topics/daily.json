@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-11",
-  "category": "projects",
-  "topic": "개인 대시보드 프로젝트 회고",
-  "slug": "topic-2026-12-11",
-  "command": "python3 scripts/generate_article.py --category projects --topic \"개인 대시보드 프로젝트 회고\" --slug topic-2026-12-11 --scaffold",
-  "generated_at": "2026-12-11T16:28:16.131518+09:00"
+  "date": "2026-12-12",
+  "category": "career",
+  "topic": "매일 30분 학습 루틴 만들기",
+  "slug": "30",
+  "command": "python3 scripts/generate_article.py --category career --topic \"매일 30분 학습 루틴 만들기\" --slug 30 --scaffold",
+  "generated_at": "2026-12-12T16:24:06.060992+09:00"
 }
