@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
-  "category": "quant",
-  "topic": "거래비용이 전략에 미치는 영향",
-  "slug": "topic-2026-12-23",
-  "command": "python3 scripts/generate_article.py --category quant --topic \"거래비용이 전략에 미치는 영향\" --slug topic-2026-12-23 --scaffold",
-  "generated_at": "2026-12-24T05:27:50.810300+09:00"
+  "date": "2026-12-25",
+  "category": "projects",
+  "topic": "개인 대시보드 프로젝트 회고",
+  "slug": "topic-2026-12-24",
+  "command": "python3 scripts/generate_article.py --category projects --topic \"개인 대시보드 프로젝트 회고\" --slug topic-2026-12-24 --scaffold",
+  "generated_at": "2026-12-25T05:28:34.449691+09:00"
 }
