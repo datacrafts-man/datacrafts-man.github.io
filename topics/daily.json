@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
-  "category": "data-analysis",
-  "topic": "결측치 처리 전략 비교",
-  "slug": "topic-2026-12-29",
-  "command": "python3 scripts/generate_article.py --category data-analysis --topic \"결측치 처리 전략 비교\" --slug topic-2026-12-29 --scaffold",
-  "generated_at": "2026-12-30T06:44:54.396940+09:00"
+  "date": "2026-12-31",
+  "category": "quant",
+  "topic": "거래비용이 전략에 미치는 영향",
+  "slug": "topic-2026-12-30",
+  "command": "python3 scripts/generate_article.py --category quant --topic \"거래비용이 전략에 미치는 영향\" --slug topic-2026-12-30 --scaffold",
+  "generated_at": "2026-12-31T08:35:23.032202+09:00"
 }
